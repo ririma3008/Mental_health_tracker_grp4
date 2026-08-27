@@ -1,0 +1,175 @@
+```css
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+}
+
+
+/* Sidebar */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 220px;
+    height: 100%;
+    background-color: #2f4050;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 16px;
+}
+
+.sidebar a:hover {
+    background-color: #40576b;
+}
+
+
+/* Main */
+
+.main {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+
+/* Top Bar */
+
+.topbar {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.topbar h1 {
+    margin: 0;
+}
+
+.topbar p {
+    color: #666;
+}
+
+
+/* Message */
+
+.message {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+
+/* Journal Box */
+
+.journal-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.journal-box h2 {
+    margin-top: 0;
+}
+
+.journal-box label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.journal-box input,
+.journal-box textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.journal-box textarea {
+    resize: vertical;
+}
+
+.journal-box button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2f4050;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.journal-box button:hover {
+    background-color: #40576b;
+}
+
+
+/* Previous Entries */
+
+.entries {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.entries h2 {
+    margin-top: 0;
+}
+
+.entry-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.entry-card h3 {
+    margin-top: 0;
+}
+
+.entry-card .date {
+    color: #777;
+    font-size: 14px;
+}
+
+.entry-card p {
+    line-height: 1.6;
+}
+
+
+/* Back Button */
+
+.back-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background-color: #2f4050;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.back-button:hover {
+    background-color: #40576b;
+}
+```
