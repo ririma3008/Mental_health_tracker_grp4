@@ -1,0 +1,889 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    color: #514a68;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fdf7ff 0%,
+            #f5f3ff 45%,
+            #eef9f8 100%
+        );
+}
+
+
+/* =========================================================
+   TOPBAR
+   ========================================================= */
+
+.patient-topbar {
+    width: 100%;
+
+    min-height: 72px;
+
+    padding: 15px 35px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.95
+    );
+
+    border-bottom:
+        1px solid #eee5f7;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    box-shadow:
+        0 4px 18px rgba(
+            116,
+            91,
+            145,
+            0.07
+        );
+}
+
+
+.patient-topbar > div {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.patient-topbar strong {
+    color: #655a80;
+
+    font-size: 20px;
+}
+
+
+.patient-topbar span {
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    background: #f1ebff;
+
+    color: #81719d;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+
+.patient-topbar nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+}
+
+
+.patient-topbar nav a {
+    padding: 9px 12px;
+
+    border-radius: 9px;
+
+    color: #6c6280;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+
+.patient-topbar nav a:hover {
+    background: #f3edff;
+
+    color: #78679c;
+}
+
+
+/* =========================================================
+   DASHBOARD
+   ========================================================= */
+
+.patient-dashboard {
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 35px 25px;
+}
+
+
+.welcome {
+    margin-bottom: 28px;
+}
+
+
+.welcome h1 {
+    color: #5c5275;
+
+    font-size: 30px;
+
+    margin-bottom: 8px;
+}
+
+
+.welcome p {
+    color: #817990;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   QUICK ACTIONS
+   ========================================================= */
+
+.patient-actions {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+
+.patient-action {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    padding: 22px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #eee5f7;
+
+    border-radius: 18px;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 8px 25px rgba(
+            116,
+            91,
+            145,
+            0.07
+        );
+
+    transition: 0.2s ease;
+}
+
+
+.patient-action:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 30px rgba(
+            116,
+            91,
+            145,
+            0.12
+        );
+}
+
+
+.patient-action span {
+    font-size: 28px;
+}
+
+
+.patient-action strong {
+    color: #625873;
+
+    font-size: 16px;
+}
+
+
+.patient-action small {
+    color: #91879f;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   GRID
+   ========================================================= */
+
+.patient-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+
+.patient-card {
+    background: rgba(
+        255,
+        255,
+        255,
+        0.96
+    );
+
+    border:
+        1px solid #eee5f7;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    box-shadow:
+        0 8px 25px rgba(
+            116,
+            91,
+            145,
+            0.07
+        );
+}
+
+
+.patient-card h2 {
+    color: #625873;
+
+    font-size: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+.patient-card h1 {
+    color: #5c5275;
+
+    margin-bottom: 10px;
+}
+
+
+.patient-card p {
+    color: #817990;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   WELLNESS
+   ========================================================= */
+
+.wellness-summary {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 12px;
+}
+
+
+.wellness-summary p {
+    padding: 13px;
+
+    background: #f7f2ff;
+
+    border-radius: 12px;
+
+    font-size: 13px;
+}
+
+
+.wellness-summary strong {
+    color: #66597e;
+}
+
+
+/* =========================================================
+   APPOINTMENTS
+   ========================================================= */
+
+.appointment-item {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    padding: 13px;
+
+    margin-bottom: 10px;
+
+    border-radius: 12px;
+
+    background: #f5f0ff;
+
+    border:
+        1px solid #e9def8;
+}
+
+
+.appointment-item strong {
+    color: #655a7d;
+}
+
+
+.appointment-item span {
+    color: #817990;
+
+    font-size: 13px;
+}
+
+
+.appointment-item small {
+    color: #8975b3;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   JOURNAL
+   ========================================================= */
+
+.journal-item {
+    padding: 13px;
+
+    margin-bottom: 10px;
+
+    border-radius: 12px;
+
+    background: #fff6f9;
+
+    border:
+        1px solid #f3dfe6;
+}
+
+
+.journal-item strong {
+    display: block;
+
+    color: #675a72;
+
+    margin-bottom: 4px;
+}
+
+
+.journal-item small {
+    color: #a18e9a;
+
+    font-size: 11px;
+}
+
+
+.journal-item p {
+    margin-top: 8px;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   NOTES
+   ========================================================= */
+
+.note-item {
+    padding: 14px;
+
+    margin-bottom: 12px;
+
+    border-radius: 12px;
+
+    background: #edf9f3;
+
+    border:
+        1px solid #d8eee1;
+}
+
+
+.note-item strong {
+    color: #5d806d;
+}
+
+
+.note-item small {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #8b9e92;
+
+    font-size: 11px;
+}
+
+
+.note-item p {
+    margin-top: 9px;
+
+    font-size: 13px;
+
+    color: #66756c;
+}
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.patient-page {
+    width: 100%;
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 40px 25px;
+}
+
+
+.patient-form-card {
+    width: 100%;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.96
+    );
+
+    padding: 35px;
+
+    border-radius: 22px;
+
+    border:
+        1px solid #eee5f7;
+
+    box-shadow:
+        0 12px 35px rgba(
+            116,
+            91,
+            145,
+            0.09
+        );
+
+    margin-bottom: 25px;
+}
+
+
+.patient-form-card h1 {
+    color: #5c5275;
+
+    margin-bottom: 8px;
+}
+
+
+.patient-form-card > p {
+    color: #817990;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   FORMS
+   ========================================================= */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #625a76;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border:
+        1px solid #ddd5e8;
+
+    border-radius: 12px;
+
+    background: #fcfaff;
+
+    color: #554d67;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.2s ease;
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #b7a3d8;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 4px rgba(
+            183,
+            163,
+            216,
+            0.15
+        );
+}
+
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* =========================================================
+   BUTTON
+   ========================================================= */
+
+.patient-button {
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #b9a6dc,
+            #a89bd4
+        );
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.patient-button:hover {
+    transform: translateY(-2px);
+
+    opacity: 0.92;
+}
+
+
+.full-button {
+    width: 100%;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   MESSAGES
+   ========================================================= */
+
+.error-message {
+    padding: 11px 14px;
+
+    margin-bottom: 18px;
+
+    border-radius: 11px;
+
+    background: #fff0f2;
+
+    border:
+        1px solid #f3ccd4;
+
+    color: #a65e6b;
+
+    font-size: 13px;
+}
+
+
+.success-message {
+    padding: 11px 14px;
+
+    margin-bottom: 18px;
+
+    border-radius: 11px;
+
+    background: #edf9f3;
+
+    border:
+        1px solid #c7e8d6;
+
+    color: #4f8669;
+
+    font-size: 13px;
+}
+
+
+.empty-text {
+    color: #9990a5;
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   JOURNAL HISTORY
+   ========================================================= */
+
+.journal-history {
+    margin-top: 20px;
+}
+
+
+.journal-entry {
+    padding: 18px;
+
+    margin-bottom: 14px;
+
+    border-radius: 14px;
+
+    background: #fff8fb;
+
+    border:
+        1px solid #f2e1e8;
+}
+
+
+.journal-entry h3 {
+    color: #665a73;
+
+    margin-bottom: 5px;
+}
+
+
+.journal-entry small {
+    color: #9b8f9c;
+
+    font-size: 11px;
+}
+
+
+.journal-entry p {
+    margin-top: 10px;
+
+    color: #6e6678;
+
+    line-height: 1.6;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+.patient-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+}
+
+
+.patient-table th {
+    padding: 13px;
+
+    background: #f3edff;
+
+    color: #66597e;
+
+    text-align: left;
+
+    font-size: 13px;
+}
+
+
+.patient-table td {
+    padding: 13px;
+
+    border-bottom:
+        1px solid #eee8f3;
+
+    color: #70677b;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   PROFILE
+   ========================================================= */
+
+.profile-card {
+    max-width: 750px;
+
+    margin: auto;
+}
+
+
+.profile-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 15px 0;
+
+    border-bottom:
+        1px solid #eee8f3;
+}
+
+
+.profile-row strong {
+    color: #665a78;
+}
+
+
+.profile-row span {
+    color: #817990;
+
+    text-align: right;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .patient-actions {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .patient-topbar {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 18px;
+    }
+
+
+    .patient-topbar nav {
+        width: 100%;
+    }
+
+
+    .patient-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .patient-page,
+    .patient-dashboard {
+        padding: 25px 18px;
+    }
+
+
+    .patient-form-card {
+        padding: 25px 20px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .patient-actions {
+        grid-template-columns: 1fr;
+    }
+
+
+    .wellness-summary {
+        grid-template-columns: 1fr;
+    }
+
+
+    .profile-row {
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+
+    .profile-row span {
+        text-align: left;
+    }
+
+}
