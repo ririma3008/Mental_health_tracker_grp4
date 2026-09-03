@@ -8,8 +8,11 @@ $database = new DatabaseConnection();
 $conn = $database->openConnection();
 
 
+<<<<<<< HEAD
 // Get form data
 
+=======
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 $name = $_POST["name"] ?? "";
 $age = $_POST["age"] ?? "";
 $username = $_POST["username"] ?? "";
@@ -17,6 +20,10 @@ $password = $_POST["password"] ?? "";
 $gender = $_POST["gender"] ?? "";
 $role = $_POST["role"] ?? "";
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 $hasError = false;
 
 
@@ -25,6 +32,10 @@ $hasError = false;
 if (!$name) {
 
     $_SESSION["nameError"] = "Name is required";
+<<<<<<< HEAD
+=======
+
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
     $hasError = true;
 }
 
@@ -34,6 +45,10 @@ if (!$name) {
 if (!$age) {
 
     $_SESSION["ageError"] = "Age is required";
+<<<<<<< HEAD
+=======
+
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
     $hasError = true;
 }
 
@@ -43,6 +58,10 @@ if (!$age) {
 if (!$username) {
 
     $_SESSION["usernameError"] = "Username is required";
+<<<<<<< HEAD
+=======
+
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
     $hasError = true;
 }
 
@@ -52,6 +71,10 @@ if (!$username) {
 if (!$password) {
 
     $_SESSION["passwordError"] = "Password is required";
+<<<<<<< HEAD
+=======
+
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
     $hasError = true;
 }
 
@@ -61,6 +84,10 @@ if (!$password) {
 if (!$gender) {
 
     $_SESSION["genderError"] = "Gender is required";
+<<<<<<< HEAD
+=======
+
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
     $hasError = true;
 }
 
@@ -70,6 +97,10 @@ if (!$gender) {
 if (!$role) {
 
     $_SESSION["roleError"] = "Role is required";
+<<<<<<< HEAD
+=======
+
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
     $hasError = true;
 }
 
@@ -93,6 +124,7 @@ if ($hasError) {
 }
 
 
+<<<<<<< HEAD
 // =========================
 // SIGN UP
 // =========================
@@ -114,6 +146,36 @@ $result = $database->signup(
 // =========================
 
 if ($result) {
+=======
+// Check if username already exists
+
+$sql = "SELECT * FROM users WHERE username = '$username'";
+
+$result = $conn->query($sql);
+
+
+if ($result->num_rows > 0) {
+
+    $_SESSION["usernameError"] = "Username already exists";
+
+    $conn->close();
+
+    header("Location: ../View/registration.php");
+
+    exit();
+}
+
+
+// Insert data into database
+
+$sql = "INSERT INTO users 
+        (name, age, username, password, gender, role)
+        VALUES 
+        ('$name', '$age', '$username', '$password', '$gender', '$role')";
+
+
+if ($conn->query($sql) === TRUE) {
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 
     $conn->close();
 
@@ -126,7 +188,10 @@ if ($result) {
     echo "Registration failed: " . $conn->error;
 
     $conn->close();
+<<<<<<< HEAD
 
+=======
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 }
 
 ?>

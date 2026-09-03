@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>MindTrack - My Profile</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+
+<div class="sidebar">
+
+    <h2>MindTrack</h2>
+
+    <a href="adminDashboard.php">Dashboard</a>
+
+    <a href="#">Patients</a>
+
+    <a href="#">Psychologists</a>
+
+    <a href="adminProfile.php">My Profile</a>
+
+    <a href="login.php">Logout</a>
+
+</div>
+
+
+
+<div class="main">
+
+
+    <div class="topbar">
+
+        <h1>My Profile</h1>
+
+        <p>Admin</p>
+
+    </div>
+
+
+
+    <div class="profile-container">
+
+        <h2>Account Information</h2>
+
+
+        <form action="#" method="post">
+
+
+            <label>Name</label>
+
+            <input
+                type="text"
+                name="name"
+                value="Admin"
+            >
+
+
+            <label>Username</label>
+
+            <input
+                type="text"
+                name="username"
+                value="admin"
+            >
+
+
+            <label>Age</label>
+
+            <input
+                type="number"
+                name="age"
+                value="25"
+            >
+
+
+            <label>Gender</label>
+
+            <select name="gender">
+
+                <option value="Male" selected>
+                    Male
+                </option>
+
+                <option value="Female">
+                    Female
+                </option>
+
+                <option value="Other">
+                    Other
+                </option>
+
+            </select>
+
+
+            <h2 class="password-title">
+                Change Password
+            </h2>
+
+
+            <label>Current Password</label>
+
+            <input
+                type="password"
+                name="currentPassword"
+            >
+
+
+            <label>New Password</label>
+
+            <input
+                type="password"
+                name="newPassword"
+            >
+
+
+            <label>Confirm New Password</label>
+
+            <input
+                type="password"
+                name="confirmPassword"
+            >
+
+
+            <div class="form-buttons">
+
+                <button
+                    type="submit"
+                    class="save-btn">
+
+                    Save Changes
+
+                </button>
+
+
+                <a
+                    href="adminDashboard.php"
+                    class="cancel-btn">
+
+                    Cancel
+
+                </a>
+
+            </div>
+
+
+        </form>
+
+    </div>
+
+
+</div>
+
+
+</body>
+
+</html>

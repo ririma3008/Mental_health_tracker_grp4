@@ -1,0 +1,268 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* =========================
+   BODY
+   ========================= */
+
+body {
+    margin: 0;
+    background-color: #f8f7f3;
+    color: #333;
+}
+
+
+/* =========================
+   SIDEBAR
+   ========================= */
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+
+    background-color: #7aa6c2;
+    color: white;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    text-align: center;
+
+    margin-top: 0;
+    margin-bottom: 35px;
+
+    font-size: 24px;
+}
+
+.sidebar a {
+    display: block;
+
+    color: white;
+    text-decoration: none;
+
+    padding: 14px;
+    margin-bottom: 8px;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #c0ccd5;
+}
+
+
+/* =========================
+   MAIN CONTENT
+   ========================= */
+
+.main {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+
+/* =========================
+   TOP BAR
+   ========================= */
+
+.topbar {
+    margin-bottom: 25px;
+}
+
+.topbar h1 {
+    margin: 0;
+
+    color: #263746;
+    font-size: 30px;
+}
+
+.topbar p {
+    color: #61717d;
+    margin-top: 8px;
+}
+
+
+/* =========================
+   PROFILE CONTAINER
+   ========================= */
+
+.profile-container {
+    background-color: #d9edf7;
+
+    padding: 30px;
+
+    max-width: 700px;
+
+    border-radius: 10px;
+
+    border: 1px solid #b8d6e5;
+
+    box-shadow: 0 3px 10px rgba(80, 130, 160, 0.2);
+}
+
+.profile-container h2 {
+    color: #34566b;
+
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   FORM LABELS
+   ========================= */
+
+.profile-container label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #405563;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   INPUTS & SELECT
+   ========================= */
+
+.profile-container input,
+.profile-container select {
+    width: 100%;
+
+    padding: 11px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #b8ced9;
+
+    border-radius: 6px;
+
+    background-color: #ffffff;
+
+    color: #333;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.profile-container input:focus,
+.profile-container select:focus {
+    border-color: #6da4c2;
+
+    box-shadow: 0 0 4px rgba(80, 150, 190, 0.25);
+}
+
+
+/* =========================
+   PASSWORD SECTION
+   ========================= */
+
+.password-heading {
+    border-top: 1px solid #bdd5e0;
+
+    padding-top: 20px;
+
+    margin-top: 15px !important;
+}
+
+
+/* =========================
+   BUTTONS
+   ========================= */
+
+.profile-buttons {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 10px;
+}
+
+
+/* =========================
+   SAVE BUTTON
+   ========================= */
+
+.profile-buttons button {
+    background-color: #4d96c4;
+
+    color: white;
+
+    border: none;
+
+    padding: 11px 20px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.profile-buttons button:hover {
+    background-color: #397da6;
+}
+
+
+/* =========================
+   CANCEL BUTTON
+   ========================= */
+
+.profile-buttons a {
+    background-color: #7d8b94;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 11px 20px;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+.profile-buttons a:hover {
+    background-color: #626f77;
+}
+
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        width: 180px;
+    }
+
+    .main {
+        margin-left: 180px;
+        padding: 20px;
+    }
+
+    .profile-container {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .topbar h1 {
+        font-size: 25px;
+    }
+}

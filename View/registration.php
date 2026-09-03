@@ -46,6 +46,7 @@ unset($_SESSION["username"]);
 
     <title>MindTrack - Register</title>
 
+<<<<<<< HEAD
     <link rel="stylesheet" href="../CSS/styles.css">
 
     <script src="../Controller/JS/checkUsername.js"></script>
@@ -54,6 +55,14 @@ unset($_SESSION["username"]);
 </head>
 
 <body class="register-page">
+=======
+    <link rel="stylesheet" href="registration.css">
+
+</head>
+
+
+<body>
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 
 
 <div class="registration-container">
@@ -64,9 +73,13 @@ unset($_SESSION["username"]);
     <h2>Register</h2>
 
 
+<<<<<<< HEAD
    <form action="../Controller/registration_validation.php" 
       method="post" 
       onsubmit="return validateForm()">
+=======
+    <form action="../Controller/registration_validation.php" method="post">
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 
 
         <table>
@@ -160,9 +173,13 @@ unset($_SESSION["username"]);
                     <input
                         type="text"
                         name="username"
+<<<<<<< HEAD
                         id="username"
                         value="<?php echo $username; ?>"
                         onkeyup="checkUsername()"
+=======
+                        value="<?php echo $username; ?>"
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
                         required
                     >
 
@@ -170,8 +187,11 @@ unset($_SESSION["username"]);
                         <?php echo $usernameError; ?>
                     </p>
 
+<<<<<<< HEAD
                     <p id="usernameResponse"></p>
 
+=======
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
                 </td>
 
             </tr>
@@ -282,7 +302,17 @@ unset($_SESSION["username"]);
                             Select Role
                         </option>
 
+<<<<<<< HEAD
                         
+=======
+                        <option value="Patient">
+                            Patient
+                        </option>
+
+                        <option value="Psychologist">
+                            Psychologist
+                        </option>
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 
                         <option value="Admin">
                             Admin

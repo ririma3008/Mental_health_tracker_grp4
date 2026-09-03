@@ -18,8 +18,12 @@ unset($_SESSION["username"]);
 <head>
     <title>MindTrack - Login</title>
 
+<<<<<<< HEAD
     <link rel="stylesheet" href="../CSS/styles.css">
     <body class="login-page">
+=======
+    <link rel="stylesheet" href="login.css">
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 </head>
 
 <body>

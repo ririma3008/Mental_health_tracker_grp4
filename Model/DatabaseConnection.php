@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 <?php
 
 class DatabaseConnection
@@ -15,7 +18,12 @@ class DatabaseConnection
 
         if ($connection->connect_error) {
 
+<<<<<<< HEAD
             die( "Connection failed: ". $connection->connect_error);
+=======
+            die("Connection failed: "
+                . $connection->connect_error);
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 
         }
 
@@ -23,6 +31,7 @@ class DatabaseConnection
     }
 
 
+<<<<<<< HEAD
 function checkExistingUserByUsername(
     $connection,
     $tableName,
@@ -74,10 +83,25 @@ function checkExistingUserByUsername(
         $sql = "SELECT *
                 FROM $tableName
                 WHERE username='$username'";
+=======
+    function signup($connection, $tableName, $name, $age, $username, $password, $gender, $role)
+    {
+
+        $sql = "INSERT INTO $tableName
+                (name, age, username, password, gender, role)
+                VALUES
+                ('" . $name . "',
+                 '" . $age . "',
+                 '" . $username . "',
+                 '" . $password . "',
+                 '" . $gender . "',
+                 '" . $role . "')";
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 
 
         $result = $connection->query($sql);
 
+<<<<<<< HEAD
 
         if ($result && $result->num_rows > 0) {
 
@@ -112,10 +136,23 @@ function checkExistingUserByUsername(
         $sql = "SELECT *
                 FROM $tableName
                 WHERE id='$id'";
+=======
+        return $result;
+    }
+
+
+    function login($connection, $tableName, $username, $password)
+    {
+
+        $sql = "SELECT * FROM $tableName
+                WHERE username='" . $username . "'
+                AND password='" . $password . "'";
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
 
 
         $result = $connection->query($sql);
 
+<<<<<<< HEAD
 
         if ($result && $result->num_rows > 0) {
 
@@ -471,8 +508,15 @@ function checkExistingUserByUsername(
 
 
         return 0;
+=======
+        return $result;
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
     }
 
 }
 
+<<<<<<< HEAD
 ?>
+=======
+?>
+>>>>>>> 59509dd8b5977a2c8c0324c5bbe8f9a7dc5f4750
